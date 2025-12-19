@@ -1,0 +1,5 @@
+timestamp,user_id,role,content
+2025-12-19 23:17:34,master_user,user,And my favorite color is blue.
+2025-12-19 23:17:34,master_user,model,That's great! Blue is a very popular and calming color. Is there anything else I can help you with today?
+2025-12-19 23:18:42,master_user,user,What is my favorite color?
+2025-12-19 23:18:42,master_user,model,"Based on our conversation history, your favorite color is blue. We noted that earlier when you told me."

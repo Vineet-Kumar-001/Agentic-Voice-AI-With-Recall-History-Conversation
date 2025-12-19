@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice AI Agent</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="bg-gray-900 text-white h-screen flex flex-col items-center justify-center">
+
+    <div class="text-center">
+        <h1 class="text-3xl font-bold mb-8">🎙️ Voice AI Agent</h1>
+        
+        <div id="status" class="mb-4 text-gray-400">Ready to listen...</div>
+
+        <button id="recordBtn" class="bg-blue-600 hover:bg-blue-500 rounded-full p-8 shadow-lg transition transform hover:scale-105">
+            <svg id="micIcon" class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"></path></svg>
+        </button>
+    </div>
+
+    <div id="chatContainer" class="mt-10 w-full max-w-md bg-gray-800 rounded-lg p-4 h-64 overflow-y-auto hidden">
+        </div>
+
+    <audio id="audioPlayer" controls class="hidden"></audio>
+
+    <script src="{{ url_for('static', filename='js/audio_recorder.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
