@@ -5,3 +5,4 @@ app = create_app()
 if __name__ == '__main__':
     # Run on 0.0.0.0 so you can test from mobile on same network if needed
     app.run(debug=True, host='0.0.0.0', port=5000)
+    print("all work clearly")
